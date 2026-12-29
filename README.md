@@ -2,7 +2,7 @@
 
 Track reported animal disease events by place and species. Reporting dates can lag actual onset and surveillance intensity varies.
 
-**Livestock and meat** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Livestock and meat** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 1 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
