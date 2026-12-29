@@ -1,0 +1,22 @@
+{
+  "name": "Global · WOAH outbreaks",
+  "hosts": [
+    "wahis.woah.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_woah_outbreaks",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_WOAH_Outbreaks.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
